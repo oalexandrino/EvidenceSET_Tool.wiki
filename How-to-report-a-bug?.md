@@ -6,7 +6,7 @@ https://github.com/oalexandrino/EvidenceSET_Tool/issues/new
 
 ## Send us your dataset of PDF files
 
-Please zip and share your dataset of PDF files to contact@evidenceset.com.br
+Please zip and share your dataset of PDF files to contact@evidenceset.com.br. It will be used for troubleshooting purposes.
 
 # Text to be used as template
 
