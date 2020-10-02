@@ -1,6 +1,10 @@
 # Please copy the text below and adapt it according to the issue.
 
+## Link to open an issue
+
 https://github.com/oalexandrino/EvidenceSET_Tool/issues/new
+
+# Text to be used as template
 
 ### Actual behaviour
 
