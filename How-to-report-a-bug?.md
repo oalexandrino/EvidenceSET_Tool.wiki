@@ -10,6 +10,15 @@ Please zip and share your dataset of PDF files to contact@evidenceset.com.br. It
 
 # Text to be used as template
 
+### Configurations that you have used
+
+Please share the following settings:
+
+Limit:
+Automatic Rename? (true, system does it; false, user does it):
+Occurrences to be removed:
+Do you want to remove your registered words? They are maintained at the "user settings" page:
+
 ### Actual behaviour
 
 A clear and concise description of what the bug is.
