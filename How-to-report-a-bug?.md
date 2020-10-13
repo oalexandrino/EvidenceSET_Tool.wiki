@@ -14,13 +14,10 @@ Please zip and share your dataset of PDF files to contact@evidenceset.com.br. It
 
 Please share the following settings:
 
-Limit:
-
-Automatic Rename? (true, system does it; false, user does it):
-
-Occurrences to be removed:
-
-Do you want to remove your registered words? They are maintained at the "user settings" page:
+* Limit:
+* Automatic Rename? (true, system does it; false, user does it):
+* Occurrences to be removed:
+* Do you want to remove your registered words? They are maintained at the "user settings" page:
 
 ### Actual behaviour
 
